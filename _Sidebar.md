@@ -3,7 +3,7 @@
 ### 📚 Daftar Modul
 
 #### PERSIAPAN
-* [Modul 1: Running Modul](Modul-1:-Running-Modul)
+* [Modul 1: Running Modul](https://github.com/sayyeone/modul-praktikum-alpro1-if-telyu/wiki/Modul-1:-Running-Modul)
 
 #### DASAR PROGRAMMING  
 * [Modul 2: I/O, Tipe Data & Variabel](Modul-2:-IO,-Tipe-Data-&-Variabel)
