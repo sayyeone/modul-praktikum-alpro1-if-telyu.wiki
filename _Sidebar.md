@@ -1,0 +1,33 @@
+## Pages (16)
+
+### 📚 Daftar Modul
+
+#### PERSIAPAN
+* [Modul 1: Running Modul](Modul-1:-Running-Modul)
+
+#### DASAR PROGRAMMING  
+* [Modul 2: I/O, Tipe Data & Variabel](Modul-2:-IO,-Tipe-Data-&-Variabel)
+* [Modul 3: Latihan 1](Modul-3:-IO-Latihan-1)
+* [Modul 4: Latihan 2](Modul-4:-IO-Latihan-2)
+
+#### PERULANGAN
+* [Modul 5-6: For-Loop](Modul-5-6:-For-Loop)
+* [Modul 12: While-Loop](Modul-12:-While-Loop)
+* [Modul 13: Repeat-Until](Modul-13:-Repeat-Until)
+
+#### PERCABANGAN
+* [Modul 9: If-Then](Modul-9:-If-Then)
+* [Modul 10: Else-If](Modul-10:-Else-If)
+* [Modul 11: Switch-Case](Modul-11:-Switch-Case)
+
+#### LANJUTAN
+* [Modul 14: Komposisi](Modul-14:-Komposisi)
+* [Modul 16: Pemrosesan Sekuensial](Modul-16:-Pemrosesan-Sekuensial)
+
+#### EVALUASI
+* [Asesmen 1](Modul-7:-Asesmen-Praktikum-1)
+* [Asesmen 2](Modul-15:-Asesmen-Praktikum-2)
+
+---
+
+**Clone this wiki locally**
