@@ -7,9 +7,12 @@ Selamat datang di modul pembelajaran Programming dengan bahasa Go! Modul ini dir
 ### **BAGIAN I: PERSIAPAN**
 - **Modul 1: Running Modul**
   - 1.1 Pengantar Praktikum
-  - 1.2 Aturan Penulisan dan Submisi Tugas
-  - 1.3 Instalasi Program Penunjang Praktikum
-  - 1.4 Struktur Program menggunakan Go
+  - 1.2 Sistem Penilaian dan Jenis Penugasan
+  - 1.3 Rencana Agenda Praktikum Semester
+  - 1.4 Tujuan Pembelajaran Modul 1
+  - 1.5 Konsep Dasar Pemrograman
+  - 1.6 Instalasi Program Penunjang Praktikum
+  - 1.7 Struktur Program Go Sederhana
 
 ### **BAGIAN II: DASAR-DASAR PROGRAMMING**
 - **Modul 2: I/O, Tipe Data & Variabel**
