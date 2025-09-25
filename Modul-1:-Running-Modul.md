@@ -1,8 +1,3 @@
-# MODUL 1: RUNNING MODUL
-## Setup Environment untuk Praktikum Algoritma dan Pemrograman 1
-
----
-
 ### 1.1 Pengantar Praktikum
 
 Praktikum Algoritma dan Pemrograman 1 merupakan salah satu aktivitas dalam rangkaian perkuliahan pada mata kuliah Algoritma dan Pemrograman 1 (kode mata kuliah **CAK1BAB3**).
