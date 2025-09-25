@@ -1,8 +1,3 @@
-# MODUL 2: INPUT/OUTPUT, TIPE DATA & VARIABEL
-## Praktikum Algoritma dan Pemrograman 1 - Bahasa Go
-
----
-
 ## 2.1 Input dan Output (I/O) - Konsep dan Implementasi
 
 ### Apa itu Input dan Output?
