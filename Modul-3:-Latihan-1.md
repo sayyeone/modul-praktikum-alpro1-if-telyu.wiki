@@ -127,52 +127,6 @@ Digit satuan: 7
 
 ---
 
-## 3.2 Casting atau Konversi Tipe Data
-
-### 📌 Konsep Dasar
-Pada bahasa pemrograman Go, tipe data bersifat **statis**, artinya tipe data yang sudah didefinisikan **tidak dapat diganti** selama program berjalan. **Casting** merupakan salah satu teknik konversi antar tipe data di dalam bahasa pemrograman.
-
----
-
-### 🔄 Casting Tipe Data Numerik
-
-#### Syntax Dasar
-```go
-var var_name data_type = data_type(value)
-```
-
-#### Contoh: Float ke Integer
-```go
-var pi float64 = 3.14
-var nilai int = int(pi)
-fmt.Println(nilai)  // Output: 3 (bagian desimal hilang)
-```
-
-> ⚠️ **Perhatian:** Saat casting dari float ke int, bagian desimal akan **dibuang** (bukan dibulatkan)
-
-#### Contoh: Integer ke Float
-```go
-var angka int = 5
-var hasil float64 = float64(angka)
-fmt.Println(hasil)  // Output: 5
-```
-
-#### Contoh: Pembagian dengan Hasil Float
-```go
-var a int = 7
-var b int = 2
-
-// Tanpa casting - integer division
-hasil1 := a / b
-fmt.Println(hasil1)  // Output: 3
-
-// Dengan casting - pembagian biasa
-hasil2 := float64(a) / float64(b)
-fmt.Println(hasil2)  // Output: 3.5
-```
-
----
-
 ### 🔤 Konversi String dan Integer (Package strconv)
 
 Untuk konversi antara string dan integer, kita menggunakan package `strconv` (singkatan dari **string conversion**).
@@ -183,7 +137,6 @@ Untuk konversi antara string dan integer, kita menggunakan package `strconv` (si
 
 ##### `Atoi` = **A**SCII **to** **i**nteger
 - Mengubah string (teks) menjadi integer (angka)
-- Nama ini berasal dari fungsi klasik di bahasa C
 - Pikirkan: **"A"** (huruf/karakter) → **"i"** (integer/angka)
 
 **Contoh sederhana:**
