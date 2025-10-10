@@ -8,7 +8,7 @@
 #### DASAR PROGRAMMING  
 * [Modul 2: I/O, Tipe Data & Variabel](https://github.com/sayyeone/modul-praktikum-alpro1-if-telyu/wiki/Modul-2:-I-O,-Tipe-Data-&-Variabel)
 * [Modul 3: Latihan 1](https://github.com/sayyeone/modul-praktikum-alpro1-if-telyu/wiki/Modul-3:-Latihan-1)
-* [Modul 4: Latihan 2](Modul-4:-IO-Latihan-2)
+* [Modul 4: Latihan 2](https://github.com/sayyeone/modul-praktikum-alpro1-if-telyu/wiki/Modul-4:-Latihan-2)
 
 #### PERULANGAN
 * [Modul 5-6: For-Loop](Modul-5-6:-For-Loop)
