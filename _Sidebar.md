@@ -11,7 +11,7 @@
 * [Modul 4: Latihan 2](https://github.com/sayyeone/modul-praktikum-alpro1-if-telyu/wiki/Modul-4:-Latihan-2)
 
 #### PERULANGAN
-* [Modul 5-6: For-Loop](Modul-5-6:-For-Loop)
+* [Modul 5-6: For-Loop](https://github.com/sayyeone/modul-praktikum-alpro1-if-telyu/wiki/Modul-5%E2%80%906:-For%E2%80%90Loop)
 * [Modul 12: While-Loop](Modul-12:-While-Loop)
 * [Modul 13: Repeat-Until](Modul-13:-Repeat-Until)
 
