@@ -160,7 +160,6 @@ Mari kita trace:
 5
 ```
 
----
 
 ---
 
