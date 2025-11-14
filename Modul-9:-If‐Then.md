@@ -1,5 +1,3 @@
-# 📚 Modul 9: Struktur Kontrol Percabangan (If Statement)
-
 ## 9.1 Apa itu Percabangan?
 
 Bayangkan kamu sedang berjalan di jalan dan menemukan persimpangan:
