@@ -17,7 +17,7 @@
 
 #### PERCABANGAN
 * [Modul 9: If-Then](https://github.com/sayyeone/modul-praktikum-alpro1-if-telyu/wiki/Modul-9:-If%E2%80%90Then)
-* [Modul 10: Else-If](Modul-10:-Else-If)
+* [Modul 10: Else-If](https://github.com/sayyeone/modul-praktikum-alpro1-if-telyu/wiki/Modul-10:-Else%E2%80%90If)
 * [Modul 11: Switch-Case](Modul-11:-Switch-Case)
 
 #### LANJUTAN
