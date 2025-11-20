@@ -1,5 +1,3 @@
-# MODUL 10: ELSE-IF DALAM BAHASA GO
-
 ## 10.1 Paradigma Percabangan
 
 Sebelumnya telah dipelajari bahwa setiap baris kode program akan dieksekusi satu persatu secara sekuensial. Artinya kode program dari baris ke-1 hingga baris terakhir akan dieksekusi satu persatu. 
