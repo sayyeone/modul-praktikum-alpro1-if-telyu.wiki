@@ -1,5 +1,3 @@
-# MODUL 11: SWITCH-CASE
-
 ## 11.1 Apa itu Switch-Case?
 
 Switch-case adalah struktur kontrol percabangan yang digunakan untuk memilih salah satu dari beberapa blok kode untuk dieksekusi. Berbeda dengan if-else yang mengevaluasi kondisi boolean (benar atau salah), switch-case bekerja dengan membandingkan nilai dari sebuah ekspresi dengan beberapa nilai konstanta yang telah ditentukan.
