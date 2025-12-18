@@ -13,7 +13,7 @@
 #### PERULANGAN
 * [Modul 5-6: For-Loop](https://github.com/sayyeone/modul-praktikum-alpro1-if-telyu/wiki/Modul-5%E2%80%906:-For%E2%80%90Loop)
 * [Modul 12: While-Loop](https://github.com/sayyeone/modul-praktikum-alpro1-if-telyu/wiki/Modul-12:-While%E2%80%90Loop)
-* [Modul 13: Repeat-Until](Modul-13:-Repeat-Until)
+* [Modul 13: Repeat-Until](https://github.com/sayyeone/modul-praktikum-alpro1-if-telyu/wiki/Modul-13:-Repeat%E2%80%90Until)
 
 #### PERCABANGAN
 * [Modul 9: If-Then](https://github.com/sayyeone/modul-praktikum-alpro1-if-telyu/wiki/Modul-9:-If%E2%80%90Then)
